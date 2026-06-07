@@ -1,0 +1,28 @@
+2026-06-07 02:38:52,861 | INFO | ============================================================
+2026-06-07 02:38:52,862 | INFO | CHANGE MANAGEMENT ETL PIPELINE — START
+2026-06-07 02:38:52,862 | INFO | Run timestamp: 2026-06-07 02:38:52
+2026-06-07 02:38:52,863 | INFO | ============================================================
+2026-06-07 02:38:52,863 | INFO | ============================================================
+2026-06-07 02:38:52,863 | INFO | STAGE 1: EXTRACT
+2026-06-07 02:38:52,863 | INFO | Reading source file: raw_data/change_raw.csv
+2026-06-07 02:38:52,932 | INFO | Rows extracted    : 5,600
+2026-06-07 02:38:52,932 | INFO | Columns extracted : 21
+2026-06-07 02:38:52,932 | INFO | Columns: ['change_id', 'number', 'change_type', 'state', 'category', 'risk_level', 'impact', 'environment', 'assignment_group', 'requested_by', 'approver', 'approved', 'sow_number', 'opened_at', 'planned_start', 'planned_end', 'closed_at', 'duration_days', 'short_description', 'implementation_notes', 'backout_plan']
+2026-06-07 02:38:52,932 | INFO | ============================================================
+2026-06-07 02:38:52,932 | INFO | STAGE 2: TRANSFORM
+2026-06-07 02:38:52,972 | INFO | Duplicates removed: 301 (same change_id)
+2026-06-07 02:38:53,062 | INFO | Date parsed [opened_at]: 0 still null after parsing
+2026-06-07 02:38:53,114 | INFO | Date parsed [planned_start]: 683 still null after parsing
+2026-06-07 02:38:53,150 | INFO | Date parsed [planned_end]: 536 still null after parsing
+2026-06-07 02:38:53,162 | INFO | Date parsed [closed_at]: 4115 still null after parsing
+2026-06-07 02:38:53,173 | INFO | Rows after transform: 5,299 (from 5,600)
+2026-06-07 02:38:53,173 | INFO | Quality issues found: 11
+2026-06-07 02:38:53,174 | INFO | ============================================================
+2026-06-07 02:38:53,174 | INFO | STAGE 3: LOAD
+2026-06-07 02:38:53,290 | INFO | Warehouse table   : change_requests_clean
+2026-06-07 02:38:53,290 | INFO | Rows loaded       : 5,299
+2026-06-07 02:38:53,290 | INFO | Database file     : outputs/change_warehouse.db
+2026-06-07 02:38:53,293 | INFO | Quality report    : outputs/quality_report.csv (11 issues logged)
+2026-06-07 02:38:53,293 | INFO | ============================================================
+2026-06-07 02:38:53,293 | INFO | ETL PIPELINE COMPLETE
+2026-06-07 02:38:53,294 | INFO | ============================================================

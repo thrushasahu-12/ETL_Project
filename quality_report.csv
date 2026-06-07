@@ -1,0 +1,12 @@
+check,severity,rows_affected,detail,generated_at
+Duplicate change_id,HIGH,301,Kept first occurrence; dropped 301 duplicates,2026-06-07 02:38:53
+Null change_type,MEDIUM,982,change_type was blank or placeholder — set to NA,2026-06-07 02:38:53
+Null/unknown state,HIGH,500,state field was blank or unrecognized,2026-06-07 02:38:53
+Null/unknown risk_level,MEDIUM,1292,risk_level was blank or placeholder — mapped to 'Unknown',2026-06-07 02:38:53
+Null category,MEDIUM,703,category had blanks/placeholders,2026-06-07 02:38:53
+Null environment,MEDIUM,977,environment had blanks/placeholders,2026-06-07 02:38:53
+Null assignment_group,MEDIUM,775,assignment_group had blanks/placeholders,2026-06-07 02:38:53
+Null/invalid approved flag,MEDIUM,3277,"approved field had blanks, 'Pending', or invalid values",2026-06-07 02:38:53
+Malformed SOW number,LOW,264,SOW values missing dash or in wrong case — reformatted to SOW-XXXX,2026-06-07 02:38:53
+Missing approver,HIGH,2674,Change requests with no approver — compliance risk,2026-06-07 02:38:53
+Closed record missing closed_at,HIGH,163,State is Closed/Review but closed_at is null — SLA calculation impossible,2026-06-07 02:38:53
